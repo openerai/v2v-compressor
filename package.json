@@ -1,0 +1,15 @@
+{
+  "name": "v2v-compressor",
+  "productName": "V2V 변환기",
+  "version": "1.0.0",
+  "description": "실촬영 원본을 V2V 업로드용으로 용량 축소 변환",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "devDependencies": {
+    "electron": "^39.8.10"
+  }
+}
